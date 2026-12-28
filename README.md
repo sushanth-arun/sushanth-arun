@@ -124,19 +124,12 @@
 <h3><em>"Sometimes you gotta run before you can walk."</em></h3>
 <p>Me deploying straight to main before reading the error logs.</p>
 
-<br />
-
-<p>
-  <img src="https://media1.tenor.com/m/h28pjKhifdwAAAAC/infinity-war-mcu.gif" width="320" alt="Thanos smiling" />
-</p>
-<h3><em>"A small price to pay for salvation."</em></h3>
-<p>Me deleting half the repo so the build finally turns green.</p>
-
 ---
 
-<img src="https://media1.tenor.com/m/8o0ymmiJ9BgAAAAC/sealyx-tony-stark.gif" width="260" alt="Tony Stark outro" />
-
-<sub>Still figuring out if it's a bug, a feature, or just my code being dramatic.</sub>
+<p>
+  <img src="https://media1.tenor.com/m/owSqFAuJu0UAAAAC/avoongers-i%27m-iron-man.gif" width="320" alt="I am Iron Man snap" />
+</p>
+<h3><em>And just like that, I'm logging off before anything breaks.</em></h3>
 
 <br /><br />
 
