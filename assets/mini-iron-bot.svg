@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 36" width="360" height="36" fill="none">
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; }
+    @keyframes patrol {
+      0%   { transform: translateX(6px); }
+      50%  { transform: translateX(282px); }
+      100% { transform: translateX(6px); }
+    }
+    .walker { animation: patrol 5s ease-in-out infinite; }
+  </style>
+
+  <!-- Subtle track line (visible on both light and dark mode) -->
+  <line x1="6" y1="30" x2="354" y2="30" stroke="#7d8590" stroke-width="1" stroke-dasharray="4 4" opacity="0.45" />
+
+  <!-- Cute ASCII Iron Man-style mini bot bouncing left <-> right -->
+  <g class="walker mono">
+    <text x="0" y="13" fill="#e63946">/^\</text>
+    <text x="26" y="13" fill="#00A8B5">*</text>
+    <text x="0" y="23" fill="#ffb703">[o]</text>
+    <text x="0" y="32" fill="#e63946">/ \</text>
+  </g>
+</svg>

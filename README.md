@@ -10,8 +10,8 @@
       <img src="https://media1.tenor.com/m/enisGa6geUEAAAAC/gif.gif" width="280" alt="Stark vibes" />
     </td>
     <td width="58%" valign="middle">
-      <img src="https://media1.tenor.com/m/qJPBDy8ctuUAAAAC/ironman-ironmandance.gif" width="90" align="right" alt="Iron Man dancing" />
       <p><strong>Briefly, me:</strong></p>
+      <img src="./assets/mini-iron-bot.svg" width="100%" alt="Mini Iron Man bot patrolling" />
       <ul>
         <li><b>Focus:</b> Python (basically English with trust issues), AI &amp; mobile/cloud builds</li>
         <li><b>Superpower:</b> Fixing bugs I introduced 5 min ago</li>
