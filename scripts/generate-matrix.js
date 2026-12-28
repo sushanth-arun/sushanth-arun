@@ -79,11 +79,11 @@ function generateSvg(data) {
       const stroke = level === 0 ? 'stroke="#21262d" stroke-width="0.6"' : '';
       const glow = level === 4 ? 'filter="url(#glowRed)"' : '';
 
-      let vibe = 'suspiciously lazy';
-      if (level === 1) vibe = 'barely moved';
-      else if (level === 2) vibe = 'actually coding';
+      let vibe = 'touching grass';
+      if (level === 1) vibe = 'low-key coding';
+      else if (level === 2) vibe = 'vibing in the IDE';
       else if (level === 3) vibe = 'locked in';
-      else if (level === 4) vibe = 'omg I\'ve been up to some shit';
+      else if (level === 4) vibe = 'absolutely cooking';
 
       cellsSvg += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${cellSize}" height="${cellSize}" rx="2.5" fill="${fill}" ${stroke} ${glow}>
         <title>${day.date}: ${count} commits — ${vibe}</title>
@@ -135,13 +135,13 @@ function generateSvg(data) {
 
   <!-- Honest Legend -->
   <g class="mono" font-size="9.5" fill="#8b949e">
-    <text x="24" y="${svgHeight - 26}">lazy</text>
-    <rect x="56" y="${svgHeight - 36}" width="11" height="11" rx="2" fill="#161b22" stroke="#21262d" stroke-width="0.6" />
-    <rect x="72" y="${svgHeight - 36}" width="11" height="11" rx="2" fill="#1f4e79" />
-    <rect x="88" y="${svgHeight - 36}" width="11" height="11" rx="2" fill="#00b4d8" />
-    <rect x="104" y="${svgHeight - 36}" width="11" height="11" rx="2" fill="#8a2be2" />
-    <rect x="120" y="${svgHeight - 36}" width="11" height="11" rx="2" fill="#ff1e42" filter="url(#glowRed)" />
-    <text x="140" y="${svgHeight - 26}" fill="#ff4d6d" font-weight="600">omg I've been up to some shit</text>
+    <text x="24" y="${svgHeight - 26}">afk</text>
+    <rect x="52" y="${svgHeight - 36}" width="11" height="11" rx="2" fill="#161b22" stroke="#21262d" stroke-width="0.6" />
+    <rect x="68" y="${svgHeight - 36}" width="11" height="11" rx="2" fill="#1f4e79" />
+    <rect x="84" y="${svgHeight - 36}" width="11" height="11" rx="2" fill="#00b4d8" />
+    <rect x="100" y="${svgHeight - 36}" width="11" height="11" rx="2" fill="#8a2be2" />
+    <rect x="116" y="${svgHeight - 36}" width="11" height="11" rx="2" fill="#ff1e42" filter="url(#glowRed)" />
+    <text x="136" y="${svgHeight - 26}" fill="#ff4d6d" font-weight="600">absolutely cooking</text>
 
     <text x="${svgWidth - 24}" y="${svgHeight - 26}" text-anchor="end" fill="#6e7681">synced daily • no arc reactor harmed</text>
   </g>

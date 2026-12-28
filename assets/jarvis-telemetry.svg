@@ -1,73 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 120" width="760" height="120" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 148" width="760" height="148" fill="none">
   <style>
     .mono { font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 
-    /* Phase 1 (0% -> 42%): JARVIS slides left -> center -> back left */
-    @keyframes jarvisSlide {
-      0%   { transform: translateX(0px); opacity: 0; }
-      6%   { transform: translateX(0px); opacity: 1; }
-      18%  { transform: translateX(270px); opacity: 1; }
-      30%  { transform: translateX(270px); opacity: 1; }
-      42%  { transform: translateX(0px); opacity: 1; }
-      100% { transform: translateX(0px); opacity: 1; }
+    /* Cute JARVIS bot: starts in middle -> glides to left -> stays parked */
+    @keyframes botGlide {
+      0%   { transform: translate(335px, 0px); opacity: 0; }
+      8%   { transform: translate(335px, -2px); opacity: 1; }
+      18%  { transform: translate(335px, 2px); opacity: 1; }
+      28%  { transform: translate(335px, 0px); opacity: 1; }
+      44%  { transform: translate(0px, 0px); opacity: 1; }
+      92%  { transform: translate(0px, 0px); opacity: 1; }
+      100% { transform: translate(0px, 0px); opacity: 0; }
     }
 
-    /* Phase 2 (42% -> 100%): Prompt + funny responses fade/reveal in sequence */
-    @keyframes revealLine1 {
-      0%, 42%  { opacity: 0; }
-      46%, 94% { opacity: 1; }
+    @keyframes eyeBlink {
+      0%, 44%, 48%, 100% { transform: scaleY(1); }
+      46% { transform: scaleY(0.15); }
+    }
+
+    @keyframes showPrompt {
+      0%, 44%  { opacity: 0; }
+      49%, 92% { opacity: 1; }
       100%     { opacity: 0; }
     }
-    @keyframes revealLine2 {
-      0%, 54%  { opacity: 0; }
-      58%, 94% { opacity: 1; }
+
+    @keyframes showReply {
+      0%, 56%  { opacity: 0; }
+      61%, 92% { opacity: 1; }
       100%     { opacity: 0; }
     }
-    @keyframes revealLine3 {
-      0%, 66%  { opacity: 0; }
-      70%, 94% { opacity: 1; }
+
+    @keyframes showMetrics {
+      0%, 68%  { opacity: 0; transform: translateY(4px); }
+      73%, 92% { opacity: 1; transform: translateY(0px); }
       100%     { opacity: 0; }
     }
-    @keyframes blink {
+
+    @keyframes cursorBlink {
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0; }
     }
 
-    .jarvis-tag {
-      animation: jarvisSlide 10s ease-in-out infinite;
-    }
-    .line1 { animation: revealLine1 10s ease-in-out infinite; }
-    .line2 { animation: revealLine2 10s ease-in-out infinite; }
-    .line3 { animation: revealLine3 10s ease-in-out infinite; }
-    .cursor { animation: blink 0.85s steps(1) infinite; }
+    .bot { animation: botGlide 11s ease-in-out infinite; }
+    .eyes { transform-origin: 42px 74px; animation: eyeBlink 3.4s infinite; }
+    .prompt-line { animation: showPrompt 11s ease-in-out infinite; }
+    .reply-line  { animation: showReply 11s ease-in-out infinite; }
+    .metrics-bar { animation: showMetrics 11s ease-in-out infinite; }
+    .cursor { animation: cursorBlink 0.85s steps(1) infinite; }
   </style>
 
-  <!-- Card frame visible cleanly on both light & dark mode -->
-  <rect x="1" y="1" width="758" height="118" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
+  <!-- Card frame (clean on both light and dark mode) -->
+  <rect x="1" y="1" width="758" height="146" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
 
-  <!-- Subtle window dots -->
+  <!-- Window chrome -->
   <circle cx="22" cy="20" r="4.5" fill="#ff5f56" />
   <circle cx="38" cy="20" r="4.5" fill="#ffbd2e" />
   <circle cx="54" cy="20" r="4.5" fill="#27c93f" />
+  <text x="72" y="24" fill="#8b949e" class="mono" font-size="10.5">jarvis-shell — zsh</text>
   <line x1="14" y1="34" x2="746" y2="34" stroke="#21262d" stroke-width="1" />
 
-  <!-- Sliding JARVIS header badge -->
-  <g class="jarvis-tag mono">
-    <text x="24" y="57" fill="#00d4e6" font-size="13" font-weight="700">[ J.A.R.V.I.S. // ONLINE ]</text>
+  <!-- Cute floating JARVIS bot -->
+  <g class="bot">
+    <!-- Antenna -->
+    <line x1="42" y1="48" x2="42" y2="56" stroke="#00d4e6" stroke-width="2" stroke-linecap="round" />
+    <circle cx="42" cy="46" r="3" fill="#00d4e6" />
+    <!-- Ears -->
+    <rect x="19" y="68" width="5" height="12" rx="2" fill="#00a8b5" />
+    <rect x="60" y="68" width="5" height="12" rx="2" fill="#00a8b5" />
+    <!-- Head -->
+    <rect x="23" y="56" width="38" height="34" rx="11" fill="#161b22" stroke="#00d4e6" stroke-width="2" />
+    <!-- Visor -->
+    <rect x="29" y="64" width="26" height="17" rx="6" fill="#0a2533" />
+    <!-- Blinking eyes -->
+    <g class="eyes">
+      <circle cx="36.5" cy="72.5" r="2.8" fill="#00f3ff" />
+      <circle cx="47.5" cy="72.5" r="2.8" fill="#00f3ff" />
+    </g>
+    <!-- Little smile -->
+    <path d="M 38 77.5 Q 42 80.5 46 77.5" stroke="#00d4e6" stroke-width="1.3" stroke-linecap="round" fill="none" />
+    <!-- Hover thruster glow -->
+    <ellipse cx="42" cy="96" rx="10" ry="2.6" fill="#00d4e6" opacity="0.4" />
+    <text x="42" y="110" text-anchor="middle" fill="#00d4e6" class="mono" font-size="8.5" font-weight="700">JARVIS</text>
   </g>
 
-  <!-- Prompt & responses -->
+  <!-- Prompt & response sequence (appears once bot docks on the left) -->
   <g class="mono" font-size="12">
-    <g class="line1">
-      <text x="24" y="77" fill="#58a6ff">$ hey jarvis, give me my daily dirty work</text>
+    <g class="prompt-line">
+      <text x="86" y="62" fill="#58a6ff">$ hey jarvis, spill my coding tea</text>
+      <rect class="cursor" x="342" y="51" width="7" height="12" fill="#00d4e6" />
     </g>
-    <g class="line2">
-      <text x="24" y="94" fill="#8b949e">&gt; scanning commits, caffeine levels &amp; questionable Friday deploys...</text>
+
+    <g class="reply-line">
+      <text x="86" y="84" fill="#8b949e">&gt; scanning commits, coffee levels &amp; main-branch lore...</text>
+      <text x="86" y="102" fill="#3fb950">&gt; vibes: immaculate. no prod was harmed (probably).</text>
     </g>
-    <g class="line3">
-      <text x="24" y="110" fill="#3fb950">&gt; done. don't judge the streak, sir. rendering stats below.</text>
+
+    <!-- Mini telemetry bar revealed after the prompt -->
+    <g class="metrics-bar">
+      <rect x="86" y="113" width="142" height="22" rx="5" fill="#161b22" stroke="#30363d" />
+      <text x="97" y="128" fill="#c9d1d9" font-size="10.5">STATUS: <tspan fill="#3fb950" font-weight="700">COOKING</tspan></text>
+
+      <rect x="238" y="113" width="152" height="22" rx="5" fill="#161b22" stroke="#30363d" />
+      <text x="249" y="128" fill="#c9d1d9" font-size="10.5">BUGS: <tspan fill="#ffbd2e" font-weight="700">FEATURES™</tspan></text>
+
+      <rect x="400" y="113" width="156" height="22" rx="5" fill="#161b22" stroke="#30363d" />
+      <text x="411" y="128" fill="#c9d1d9" font-size="10.5">SLEEP: <tspan fill="#ff4d6d" font-weight="700">OPTIONAL</tspan></text>
+
+      <rect x="566" y="113" width="164" height="22" rx="5" fill="#161b22" stroke="#30363d" />
+      <text x="577" y="128" fill="#c9d1d9" font-size="10.5">STATS: <tspan fill="#00d4e6" font-weight="700">UNLOCKED ↓</tspan></text>
     </g>
   </g>
-
-  <rect class="cursor" x="456" y="99" width="7" height="12" fill="#00d4e6" />
 </svg>
