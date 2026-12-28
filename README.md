@@ -1,5 +1,5 @@
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=00A8B5&vcenter=true&width=760&height=48&lines=Hi%2C+I'm+Sushanth+Arun;Sometimes+I+push+to+main+on+Fridays;Pretending+I'm+Tony+Stark+on+a+student+budget;Cloud%2C+AI+%26+breaking+things+neatly;Running+on+coffee%2C+Linux+%26+questionable+sleep;It+works+on+my+machine%E2%84%A2;Still+waiting+for+my+actual+JARVIS;Turning+TODOs+into+future-me+problems;Compiling+code+and+mild+chaos;Yes%2C+I+tried+turning+it+off+and+on+again" alt="Intro banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=00A8B5&vcenter=true&width=760&height=48&lines=Hi%2C+I'm+Sushanth+Arun;Sometimes+I+push+to+main+on+Fridays;Pretending+I'm+Tony+Stark+on+a+student+budget;Cloud%2C+AI+%26+breaking+things+neatly;Running+on+Linux%2C+playlists+%26+questionable+sleep;It+works+on+my+machine%E2%84%A2;Still+waiting+for+my+actual+JARVIS;Turning+TODOs+into+future-me+problems;Compiling+code+and+mild+chaos;Yes%2C+I+tried+turning+it+off+and+on+again" alt="Intro banner" />
 </a>
 
 <br />
@@ -10,20 +10,14 @@
       <img src="https://media1.tenor.com/m/enisGa6geUEAAAAC/gif.gif" width="280" alt="Stark vibes" />
     </td>
     <td width="58%" valign="middle">
-      <img src="./assets/jarvis-orb.svg" width="84" align="right" alt="Golden JARVIS Orb" />
-      <p><strong>⚡ Current Loadout</strong></p>
+      <img src="https://media1.tenor.com/m/RmwcPnW-ZFYAAAAC/avengers-doomsday-doctor-doom.gif" width="90" align="right" alt="Avengers Doomsday" />
+      <p><strong>⚡ Briefly, me:</strong></p>
       <ul>
-        <li><b>Focus:</b> Cloud, Mainframes &amp; AI Systems</li>
+        <li><b>Focus:</b> Python (basically English with trust issues), AI &amp; mobile/cloud builds</li>
         <li><b>Superpower:</b> Fixing bugs I introduced 5 min ago</li>
         <li><b>Weakness:</b> Missing semicolons &amp; Friday deploys</li>
-        <li><b>Status:</b> Building, learning &amp; sipping coffee</li>
+        <li><b>Status:</b> Shipping side quests &amp; pretending I slept 8 hrs</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/IBM_LinuxONE-0043CE?style=flat-square&logo=ibm&logoColor=white" alt="LinuxONE" />
-        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" />
-        <img src="https://img.shields.io/badge/AI_Core-00A8B5?style=flat-square" alt="AI Core" />
-        <img src="https://img.shields.io/badge/Stark_Level-Intern-FF5722?style=flat-square" alt="Stark Level" />
-      </p>
     </td>
   </tr>
 </table>
