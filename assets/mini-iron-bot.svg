@@ -12,8 +12,6 @@
     .dvd-x { animation: bounceX 4.7s linear infinite alternate; }
     .dvd-y { animation: bounceY 2.9s linear infinite alternate; }
   </style>
-  <!-- Subtle boundary box for the Briefly, me: section -->
-  <rect x="1" y="1" width="418" height="108" rx="8" stroke="#7d8590" stroke-width="1" stroke-dasharray="4 4" opacity="0.3" />
   <text x="14" y="28" class="label">Briefly, me:</text>
   <!-- DVD-logo style bouncing dancing Iron Man -->
   <g class="dvd-x">
