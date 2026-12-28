@@ -102,6 +102,26 @@
 
 ---
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://media1.tenor.com/m/8xaqCn-ckAIAAAAC/annoying-orange-thanos.gif" width="220" alt="Thanos snap" /><br /><br />
+      <em>"I am... inevitable."</em><br />
+      <sub>— Thanos, and also every merge conflict at 11:59 PM.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://media1.tenor.com/m/h28pjKhifdwAAAAC/infinity-war-mcu.gif" width="220" alt="Thanos smiling" /><br /><br />
+      <em>"A small price to pay for salvation."</em><br />
+      <sub>— Me deleting half the repo so the build finally passes.</sub>
+    </td>
+  </tr>
+</table>
+
+> *"I can do this all day."* — Captain America, and my laptop fan opening 40 Chrome tabs.  
+> *"We have a Hulk."* — Tony Stark. I have `console.log()` and pure optimism.
+
+---
+
 <img src="https://media1.tenor.com/m/8o0ymmiJ9BgAAAAC/sealyx-tony-stark.gif" width="260" alt="Tony Stark outro" />
 
 <sub>Still figuring out if it's a bug, a feature, or just my code being dramatic.</sub>
