@@ -4,7 +4,29 @@
 
 <br />
 
-<img src="https://media1.tenor.com/m/enisGa6geUEAAAAC/gif.gif" width="280" alt="Stark vibes" />
+<table width="100%">
+  <tr>
+    <td width="42%" valign="middle">
+      <img src="https://media1.tenor.com/m/enisGa6geUEAAAAC/gif.gif" width="280" alt="Stark vibes" />
+    </td>
+    <td width="58%" valign="middle">
+      <img src="./assets/jarvis-orb.svg" width="84" align="right" alt="Golden JARVIS Orb" />
+      <p><strong>⚡ Current Loadout</strong></p>
+      <ul>
+        <li><b>Focus:</b> Cloud, Mainframes &amp; AI Systems</li>
+        <li><b>Superpower:</b> Fixing bugs I introduced 5 min ago</li>
+        <li><b>Weakness:</b> Missing semicolons &amp; Friday deploys</li>
+        <li><b>Status:</b> Building, learning &amp; sipping coffee</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/IBM_LinuxONE-0043CE?style=flat-square&logo=ibm&logoColor=white" alt="LinuxONE" />
+        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" />
+        <img src="https://img.shields.io/badge/AI_Core-00A8B5?style=flat-square" alt="AI Core" />
+        <img src="https://img.shields.io/badge/Stark_Level-Intern-FF5722?style=flat-square" alt="Stark Level" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -102,27 +124,35 @@
 
 ---
 
-<p>
-  <img src="https://media1.tenor.com/m/8xaqCn-ckAIAAAAC/annoying-orange-thanos.gif" width="320" alt="Thanos snap" />
-</p>
-<h3><em>"Dread it, run from it, destiny still arrives."</em></h3>
-<p>Same goes for every 11:59 PM deadline I swore I'd start early.</p>
-
-<br />
-
-<p>
-  <img src="https://media1.tenor.com/m/z2xbwNxjZ0AAAAAC/doctor-doom-absolute-doom.gif" width="320" alt="Doctor Doom" />
-</p>
-<h3><em>"The multiverse is an abomination. A plague of infinite possibilities and zero accountability."</em></h3>
-<p>Sounds like every group project branch at 2 AM.</p>
-
-<br />
-
-<p>
-  <img src="https://media1.tenor.com/m/hJIicmmO1ZwAAAAC/iron-man-meme.gif" width="320" alt="Tony Stark" />
-</p>
-<h3><em>"Sometimes you gotta run before you can walk."</em></h3>
-<p>Me deploying straight to main before reading the error logs.</p>
+<table width="100%">
+  <tr>
+    <td width="44%" valign="middle">
+      <img src="https://media1.tenor.com/m/8xaqCn-ckAIAAAAC/annoying-orange-thanos.gif" width="300" alt="Thanos snap" />
+    </td>
+    <td width="56%" valign="middle">
+      <h3><em>"Dread it, run from it, destiny still arrives."</em></h3>
+      <p>Same goes for every 11:59 PM deadline I swore I'd start early.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="44%" valign="middle">
+      <img src="https://media1.tenor.com/m/z2xbwNxjZ0AAAAAC/doctor-doom-absolute-doom.gif" width="300" alt="Doctor Doom" />
+    </td>
+    <td width="56%" valign="middle">
+      <h3><em>"The multiverse is an abomination. A plague of infinite possibilities and zero accountability."</em></h3>
+      <p>Sounds like every group project branch at 2 AM.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="44%" valign="middle">
+      <img src="https://media1.tenor.com/m/hJIicmmO1ZwAAAAC/iron-man-meme.gif" width="300" alt="Tony Stark" />
+    </td>
+    <td width="56%" valign="middle">
+      <h3><em>"Sometimes you gotta run before you can walk."</em></h3>
+      <p>Me deploying straight to main before reading the error logs.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
