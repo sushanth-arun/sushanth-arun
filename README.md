@@ -90,7 +90,7 @@
 <table>
   <tr>
     <td valign="middle">
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=sushanth-arun&show_icons=true&theme=transparent&title_color=00A8B5&text_color=7d8590&icon_color=00A8B5&hide_border=true&count_private=true&custom_title=JARVIS%20%2F%2F%20Coding%20Tea" alt="GitHub Stats" height="160" />
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=sushanth-arun&show_icons=true&theme=transparent&title_color=00A8B5&text_color=7d8590&icon_color=00A8B5&hide_border=true&count_private=true&custom_title=Coding%20Tea" alt="GitHub Stats" height="160" />
     </td>
     <td valign="middle">
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=sushanth-arun&background=00000000&ring=00A8B5&fire=FF4D6D&currStreakLabel=00A8B5&sideLabels=7d8590&dates=7d8590&currStreakNum=7d8590&sideNums=7d8590&stroke=30363d&hide_border=true" alt="Streak Stats" height="160" />
