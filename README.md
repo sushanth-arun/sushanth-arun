@@ -102,32 +102,35 @@
 
 ---
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://media1.tenor.com/m/8xaqCn-ckAIAAAAC/annoying-orange-thanos.gif" width="300" alt="Thanos snap" /><br /><br />
-      <strong><em>"Dread it, run from it, destiny still arrives."</em></strong><br />
-      — Thanos, and also every 11:59 PM deadline I swore I'd start early.
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://media1.tenor.com/m/z2xbwNxjZ0AAAAAC/doctor-doom-absolute-doom.gif" width="300" alt="Doctor Doom" /><br /><br />
-      <strong><em>"New mask, same task."</em></strong><br />
-      — Doctor Doom (and me changing the CSS color instead of fixing the backend bug).
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://media1.tenor.com/m/hJIicmmO1ZwAAAAC/iron-man-meme.gif" width="300" alt="Tony Stark reaction" /><br /><br />
-      <strong><em>"We have a Hulk."</em></strong><br />
-      — Tony Stark. I have <code>console.log()</code> and pure optimism.
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://media1.tenor.com/m/h28pjKhifdwAAAAC/infinity-war-mcu.gif" width="300" alt="Thanos smiling" /><br /><br />
-      <strong><em>"A small price to pay for salvation."</em></strong><br />
-      — Me deleting half the repo so the build finally passes.
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://media1.tenor.com/m/8xaqCn-ckAIAAAAC/annoying-orange-thanos.gif" width="320" alt="Thanos snap" />
+</p>
+<h3><em>"Dread it, run from it, destiny still arrives."</em></h3>
+<p>Same goes for every 11:59 PM deadline I swore I'd start early.</p>
+
+<br />
+
+<p>
+  <img src="https://media1.tenor.com/m/z2xbwNxjZ0AAAAAC/doctor-doom-absolute-doom.gif" width="320" alt="Doctor Doom" />
+</p>
+<h3><em>"The multiverse is an abomination. A plague of infinite possibilities and zero accountability."</em></h3>
+<p>Sounds like every group project branch at 2 AM.</p>
+
+<br />
+
+<p>
+  <img src="https://media1.tenor.com/m/hJIicmmO1ZwAAAAC/iron-man-meme.gif" width="320" alt="Tony Stark" />
+</p>
+<h3><em>"Sometimes you gotta run before you can walk."</em></h3>
+<p>Me deploying straight to main before reading the error logs.</p>
+
+<br />
+
+<p>
+  <img src="https://media1.tenor.com/m/h28pjKhifdwAAAAC/infinity-war-mcu.gif" width="320" alt="Thanos smiling" />
+</p>
+<h3><em>"A small price to pay for salvation."</em></h3>
+<p>Me deleting half the repo so the build finally turns green.</p>
 
 ---
 
