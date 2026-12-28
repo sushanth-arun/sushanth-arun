@@ -78,7 +78,6 @@
     </g>
     <circle cx="48" cy="88" r="6" fill="#ffaa00" filter="url(#goldBlur)" />
     <circle cx="48" cy="88" r="3.2" fill="#fff8d6" />
-    <text x="48" y="136" text-anchor="middle" fill="#fbbf24" class="mono" font-size="9.5" font-weight="700">jarvis</text>
   </g>
 
   <!-- Prompt & replies -->
