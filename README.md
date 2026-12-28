@@ -10,13 +10,7 @@
       <img src="https://media1.tenor.com/m/enisGa6geUEAAAAC/gif.gif" width="280" alt="Stark vibes" />
     </td>
     <td width="58%" valign="middle">
-      <img src="./assets/mini-iron-bot.svg" width="100%" alt="Briefly, me with dancing mini bot" />
-      <ul>
-        <li><b>Focus:</b> Python (basically English with trust issues), AI &amp; mobile/cloud builds</li>
-        <li><b>Superpower:</b> Fixing bugs I introduced 5 min ago</li>
-        <li><b>Weakness:</b> Missing semicolons &amp; Friday deploys</li>
-        <li><b>Status:</b> Shipping side quests &amp; pretending I slept 8 hrs</li>
-      </ul>
+      <img src="./assets/mini-iron-bot.svg" width="100%" alt="Briefly, me with DVD-bouncing Iron Man" />
     </td>
   </tr>
 </table>
