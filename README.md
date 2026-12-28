@@ -1,5 +1,5 @@
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=00f3ff&vcenter=true&width=720&height=48&lines=Hi%2C+I'm+Sushanth+Arun;Sometimes+I+push+to+main+on+Fridays;Pretending+I'm+Tony+Stark+on+a+student+budget;Cloud%2C+AI+%26+breaking+things+neatly;Running+on+coffee%2C+Linux+%26+questionable+sleep" alt="Intro banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=00A8B5&vcenter=true&width=760&height=48&lines=Hi%2C+I'm+Sushanth+Arun;Sometimes+I+push+to+main+on+Fridays;Pretending+I'm+Tony+Stark+on+a+student+budget;Cloud%2C+AI+%26+breaking+things+neatly;Running+on+coffee%2C+Linux+%26+questionable+sleep;It+works+on+my+machine%E2%84%A2;Still+waiting+for+my+actual+JARVIS;Turning+TODOs+into+future-me+problems;Compiling+code+and+mild+chaos;Yes%2C+I+tried+turning+it+off+and+on+again" alt="Intro banner" />
 </a>
 
 <br />
@@ -22,32 +22,28 @@
 
 #### Stuff that actually survived a git push
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/sushanth-arun/FlowCastAI">🌊 FlowCast AI</a></strong><br />
-      <sub>Supply-Chain Decision Support &bull; IBM Z Global 3rd Place</sub>
-      <p>
-        <img src="https://img.shields.io/badge/Done-00b4d8?style=flat-square" alt="Done" />
-        <img src="https://img.shields.io/badge/LinuxONE-0043CE?style=flat-square&logo=ibm&logoColor=white" alt="IBM LinuxONE" />
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      </p>
+      <sub>Supply-Chain Decision Support &bull; IBM Z Global 3rd Place</sub><br /><br />
+      <img src="https://img.shields.io/badge/Done-00A8B5?style=flat-square" alt="Done" />
+      <img src="https://img.shields.io/badge/LinuxONE-0043CE?style=flat-square&logo=ibm&logoColor=white" alt="IBM LinuxONE" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
       <ul>
-        <li>3 ML models (asset health, delay, stockout risk); 97% classification accuracy.</li>
-        <li>ONNX SIMD inference on <b>IBM LinuxONE (s390x)</b>: &lt;0.02ms latency, 57K–78K req/s.</li>
+        <li>3 ML models (asset health, delay, stockout risk) at 97% accuracy.</li>
+        <li>ONNX SIMD inference on <b>IBM LinuxONE (s390x)</b>: &lt;0.02ms, 57K–78K req/s.</li>
         <li>3-warehouse rebalancing solver simulating $13,350 net disruption savings.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/sushanth-arun/t2d-home-foods-app">🍱 T2D Home Foods App</a></strong><br />
-      <sub>Mobile Ordering &amp; Cloud Kitchen Operations</sub>
-      <p>
-        <img src="https://img.shields.io/badge/In%20Progress-FF5722?style=flat-square" alt="In Progress" />
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-        <img src="https://img.shields.io/badge/Razorpay-0C2340?style=flat-square&logo=razorpay&logoColor=white" alt="Razorpay" />
-      </p>
+      <sub>Mobile Ordering &amp; Cloud Kitchen Operations</sub><br /><br />
+      <img src="https://img.shields.io/badge/In%20Progress-FF5722?style=flat-square" alt="In Progress" />
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+      <img src="https://img.shields.io/badge/Razorpay-0C2340?style=flat-square&logo=razorpay&logoColor=white" alt="Razorpay" />
       <ul>
         <li>Cross-platform Flutter/Dart app with real-time Cloud Firestore streams.</li>
         <li>Customer &amp; admin flows locked down with strict RBAC security rules.</li>
@@ -58,13 +54,11 @@
   <tr>
     <td width="50%" valign="top">
       <strong>🏢 Project Tambo</strong><br />
-      <sub>Smart Residence 3D Dashboard</sub>
-      <p>
-        <img src="https://img.shields.io/badge/Done-00b4d8?style=flat-square" alt="Done" />
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white" alt="Three.js" />
-        <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
-      </p>
+      <sub>Smart Residence 3D Dashboard</sub><br /><br />
+      <img src="https://img.shields.io/badge/Done-00A8B5?style=flat-square" alt="Done" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white" alt="Three.js" />
+      <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
       <ul>
         <li>Admin and resident flows with unit-aware routing and access guards.</li>
         <li>GPU-accelerated WebGL backgrounds using Three.js/OGL.</li>
@@ -73,13 +67,11 @@
     </td>
     <td width="50%" valign="top">
       <strong>🔍 AI Image Authenticity Detector</strong><br />
-      <sub>Synthetic Forgery Defense &bull; Yukta National Finalist</sub>
-      <p>
-        <img src="https://img.shields.io/badge/Done-00b4d8?style=flat-square" alt="Done" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      </p>
+      <sub>Synthetic Forgery Defense &bull; Yukta National Finalist</sub><br /><br />
+      <img src="https://img.shields.io/badge/Done-00A8B5?style=flat-square" alt="Done" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
       <ul>
         <li>Multi-stage detector combining CNN classification and metadata forensics.</li>
         <li>Frequency-domain analysis pipeline catching GAN and diffusion artifacts.</li>
@@ -91,19 +83,17 @@
 
 ---
 
-```bash
-$ hey jarvis, give me my daily dirty work
-[jarvis] scanning repos, counting caffeine-induced commits, ignoring TODOs...
-[jarvis] done. don't judge the streak, sir.
-```
+<img src="./assets/jarvis-telemetry.svg" width="100%" alt="JARVIS Telemetry Terminal" />
+
+<br />
 
 <table>
   <tr>
     <td valign="middle">
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=sushanth-arun&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&custom_title=JARVIS%20%2F%2F%20Daily%20Dirty%20Work" alt="GitHub Stats" height="160" />
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=sushanth-arun&show_icons=true&theme=transparent&title_color=00A8B5&text_color=7d8590&icon_color=00A8B5&hide_border=true&count_private=true&custom_title=JARVIS%20%2F%2F%20Daily%20Dirty%20Work" alt="GitHub Stats" height="160" />
     </td>
     <td valign="middle">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=sushanth-arun&theme=tokyonight&hide_border=true" alt="Streak Stats" height="160" />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=sushanth-arun&background=00000000&ring=00A8B5&fire=FF4D6D&currStreakLabel=00A8B5&sideLabels=7d8590&dates=7d8590&currStreakNum=7d8590&sideNums=7d8590&stroke=30363d&hide_border=true" alt="Streak Stats" height="160" />
     </td>
   </tr>
 </table>
@@ -112,9 +102,9 @@ $ hey jarvis, give me my daily dirty work
 
 ---
 
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=sushantharun2006@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/sushantharun/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/sushanth-arun" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=sushantharun2006@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sushantharun/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-0077B5?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjlWMTRjMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOUgxMi43NjR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" height="32" alt="LinkedIn" /></a>
+<a href="https://github.com/sushanth-arun" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=github&logoColor=white" height="32" alt="GitHub" /></a>
 
 <br /><br />
 
