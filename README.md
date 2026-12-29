@@ -1,5 +1,5 @@
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=00A8B5&vcenter=true&width=760&height=48&lines=Hi%2C+I'm+Sushanth+Arun;Sometimes+I+push+to+main+on+Fridays;Pretending+I'm+Tony+Stark+on+a+student+budget;Cloud%2C+AI+%26+breaking+things+neatly;Running+on+Linux%2C+playlists+%26+questionable+sleep;It+works+on+my+machine%E2%84%A2;Still+waiting+for+my+actual+JARVIS;Turning+TODOs+into+future-me+problems;Compiling+code+and+mild+chaos;Yes%2C+I+tried+turning+it+off+and+on+again" alt="Intro banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=22&duration=2600&pause=900&color=00A8B5&vCenter=true&width=640&height=64&lines=I...+am...+Iron...;jk.+I'm+Sushanth+Arun;Sometimes+I+push+to+main+on+Fridays;Tony+Stark+on+a+student+budget;Cloud%2C+AI+%26+breaking+things+neatly;Running+on+Linux+%26+questionable+sleep;It+works+on+my+machine%E2%84%A2;Still+waiting+for+my+actual+JARVIS;Compiling+code+and+mild+chaos;Yes%2C+I+tried+turning+it+off+%26+on" width="100%" alt="Intro banner" />
 </a>
 
 <br />
@@ -117,7 +117,9 @@
       <img src="https://media1.tenor.com/m/8xaqCn-ckAIAAAAC/annoying-orange-thanos.gif" width="300" alt="Thanos snap" />
     </td>
     <td width="56%" valign="middle">
-      <h3><em>"Dread it, run from it, destiny still arrives."</em></h3>
+      <blockquote>
+        <h3><code>"Dread it, run from it, destiny still arrives."</code></h3>
+      </blockquote>
       <p>Same goes for every 11:59 PM deadline I swore I'd start early.</p>
     </td>
   </tr>
@@ -126,7 +128,9 @@
       <img src="https://media1.tenor.com/m/z2xbwNxjZ0AAAAAC/doctor-doom-absolute-doom.gif" width="300" alt="Doctor Doom" />
     </td>
     <td width="56%" valign="middle">
-      <h3><em>"The multiverse is an abomination. A plague of infinite possibilities and zero accountability."</em></h3>
+      <blockquote>
+        <h3><code>"The multiverse is an abomination. A plague of infinite possibilities and zero accountability."</code></h3>
+      </blockquote>
       <p>Sounds like every group project branch at 2 AM.</p>
     </td>
   </tr>
@@ -135,7 +139,9 @@
       <img src="https://media1.tenor.com/m/hJIicmmO1ZwAAAAC/iron-man-meme.gif" width="300" alt="Tony Stark" />
     </td>
     <td width="56%" valign="middle">
-      <h3><em>"Sometimes you gotta run before you can walk."</em></h3>
+      <blockquote>
+        <h3><code>"Sometimes you gotta run before you can walk."</code></h3>
+      </blockquote>
       <p>Me deploying straight to main before reading the error logs.</p>
     </td>
   </tr>
