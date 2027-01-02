@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" fill="none">
+  <defs>
+    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.95" />
+      <stop offset="28%" stop-color="#ffaa00" stop-opacity="0.7" />
+      <stop offset="65%" stop-color="#d97706" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0" />
+    </radialGradient>
+    <filter id="goldBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes corePulse {
+      0%, 100% { opacity: 0.85; transform: scale(0.95); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+    .cw { transform-origin: 100px 100px; animation: spinCW 14s linear infinite; }
+    .ccw { transform-origin: 100px 100px; animation: spinCCW 9s linear infinite; }
+    .cw-fast { transform-origin: 100px 100px; animation: spinCW 6s linear infinite; }
+    .pulse { transform-origin: 100px 100px; animation: corePulse 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Outer ambient golden aura -->
+  <circle cx="100" cy="100" r="90" fill="url(#orbGlow)" />
+
+  <!-- Outer fractured hologram ring -->
+  <g class="cw" filter="url(#goldBlur)">
+    <circle cx="100" cy="100" r="76" stroke="#ffaa00" stroke-width="1.4" stroke-dasharray="14 6 3 6 22 8" opacity="0.75" />
+    <circle cx="100" cy="100" r="68" stroke="#ffd166" stroke-width="0.9" stroke-dasharray="4 7" opacity="0.65" />
+    <circle cx="100" cy="100" r="82" stroke="#f59e0b" stroke-width="0.8" stroke-dasharray="28 18 8 14" opacity="0.45" />
+  </g>
+
+  <!-- Mid counter-rotating geometric arcs -->
+  <g class="ccw" filter="url(#goldBlur)">
+    <circle cx="100" cy="100" r="56" stroke="#fbbf24" stroke-width="2" stroke-dasharray="24 10 8 10 18 14" opacity="0.85" />
+    <circle cx="100" cy="100" r="46" stroke="#f59e0b" stroke-width="1.1" stroke-dasharray="6 5" opacity="0.7" />
+    <!-- Neural spokes -->
+    <g stroke="#ffd166" stroke-width="1" opacity="0.55">
+      <line x1="100" y1="24" x2="100" y2="42" />
+      <line x1="100" y1="158" x2="100" y2="176" />
+      <line x1="24" y1="100" x2="42" y2="100" />
+      <line x1="158" y1="100" x2="176" y2="100" />
+      <line x1="46" y1="46" x2="59" y2="59" />
+      <line x1="141" y1="141" x2="154" y2="154" />
+      <line x1="154" y1="46" x2="141" y2="59" />
+      <line x1="59" y1="141" x2="46" y2="154" />
+    </g>
+  </g>
+
+  <!-- Inner tilted orbit rings -->
+  <g class="cw-fast" filter="url(#goldBlur)">
+    <ellipse cx="100" cy="100" rx="34" ry="16" stroke="#ffd166" stroke-width="1.4" opacity="0.85" transform="rotate(28 100 100)" />
+    <ellipse cx="100" cy="100" rx="34" ry="16" stroke="#ff9f1c" stroke-width="1.2" opacity="0.75" transform="rotate(-38 100 100)" />
+    <circle cx="100" cy="100" r="24" stroke="#fff3b0" stroke-width="1.6" stroke-dasharray="9 6" opacity="0.9" />
+  </g>
+
+  <!-- Glowing energy core -->
+  <g class="pulse" filter="url(#goldBlur)">
+    <circle cx="100" cy="100" r="14" fill="#ffaa00" opacity="0.9" />
+    <circle cx="100" cy="100" r="7.5" fill="#fff8d6" />
+  </g>
+</svg>
